@@ -24,7 +24,7 @@ export default function EventsPage() {
         </p>
       </section>
       
-      <div className="bg-blue-50 p-6 rounded-lg">
+      <div className="bg-amber-50 border border-amber-200 p-6 rounded-lg">
         <h3 className="text-xl font-bold mb-4">Stay Updated</h3>
         <p className="mb-4">Check back regularly for information about upcoming events and activities.</p>
       </div>

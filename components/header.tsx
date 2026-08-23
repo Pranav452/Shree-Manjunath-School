@@ -11,6 +11,8 @@ import { useSmoothScroll } from "./scroll-context"
 const navLinks = [
   { name: "About Us", href: "/about" },
   { name: "Programs", href: "/programs" },
+  { name: "Admissions", href: "/admissions" },
+  { name: "Fees", href: "/fees" },
   { name: "Board Members", href: "/faculty" },
   { name: "Contact", href: "/contact" },
 ]

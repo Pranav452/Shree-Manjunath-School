@@ -1,3 +1,4 @@
+import AdmissionsBanner from "@/components/admissions-banner"
 import Hero from "@/components/sections/hero"
 import About from "@/components/sections/about"
 import Programs from "@/components/sections/programs"
@@ -14,6 +15,7 @@ import Contact from "@/components/sections/contact"
 export default function Home() {
   return (
     <>
+      <AdmissionsBanner />
       <Hero />
       <About />
       <Nurturing />

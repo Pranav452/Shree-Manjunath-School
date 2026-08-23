@@ -76,8 +76,8 @@ export default function ContactSection() {
           
           <div className="space-y-6 mb-8">
             <div className="flex items-start">
-              <div className="bg-blue-100 p-3 rounded-full mr-4">
-                <Phone className="h-5 w-5 text-blue-600" />
+              <div className="bg-amber-100 p-3 rounded-full mr-4">
+                <Phone className="h-5 w-5 text-amber-800" />
               </div>
               <div>
                 <h3 className="font-semibold mb-1">Phone</h3>
@@ -87,8 +87,8 @@ export default function ContactSection() {
             </div>
             
             <div className="flex items-start">
-              <div className="bg-blue-100 p-3 rounded-full mr-4">
-                <Mail className="h-5 w-5 text-blue-600" />
+              <div className="bg-amber-100 p-3 rounded-full mr-4">
+                <Mail className="h-5 w-5 text-amber-800" />
               </div>
               <div>
                 <h3 className="font-semibold mb-1">Email</h3>
@@ -98,8 +98,8 @@ export default function ContactSection() {
             </div>
             
             <div className="flex items-start">
-              <div className="bg-blue-100 p-3 rounded-full mr-4">
-                <MapPin className="h-5 w-5 text-blue-600" />
+              <div className="bg-amber-100 p-3 rounded-full mr-4">
+                <MapPin className="h-5 w-5 text-amber-800" />
               </div>
               <div>
                 <h3 className="font-semibold mb-1">Address</h3>
@@ -112,8 +112,8 @@ export default function ContactSection() {
             </div>
             
             <div className="flex items-start">
-              <div className="bg-blue-100 p-3 rounded-full mr-4">
-                <Clock className="h-5 w-5 text-blue-600" />
+              <div className="bg-amber-100 p-3 rounded-full mr-4">
+                <Clock className="h-5 w-5 text-amber-800" />
               </div>
               <div>
                 <h3 className="font-semibold mb-1">Office Hours</h3>

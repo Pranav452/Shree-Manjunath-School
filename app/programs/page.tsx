@@ -64,7 +64,7 @@ export default function ProgramsPage() {
               className="space-y-4"
             >
               <div className="relative">
-                <h3 className="text-xl font-bold mb-4 relative z-10 bg-gradient-to-r from-amber-600 to-amber-800 bg-clip-text text-transparent">
+                <h3 className="text-xl font-bold mb-4 relative z-10 bg-gradient-to-r from-amber-700 to-amber-900 bg-clip-text text-transparent">
                   🌍 Master Spoken English and Foreign Languages
                 </h3>
                 <div className="absolute -top-1 -left-2 w-full h-8 bg-gradient-to-r from-amber-100 to-amber-200 rounded-lg opacity-30 -z-10"></div>
@@ -82,10 +82,10 @@ export default function ProgramsPage() {
               className="space-y-4"
             >
               <div className="relative">
-                <h3 className="text-xl font-bold mb-4 relative z-10 bg-gradient-to-r from-blue-600 to-blue-800 bg-clip-text text-transparent">
+                <h3 className="text-xl font-bold mb-4 relative z-10 bg-gradient-to-r from-amber-700 to-amber-900 bg-clip-text text-transparent">
                   💼 Job Placement Assistance Across Sectors
                 </h3>
-                <div className="absolute -top-1 -left-2 w-full h-8 bg-gradient-to-r from-blue-100 to-blue-200 rounded-lg opacity-30 -z-10"></div>
+                <div className="absolute -top-1 -left-2 w-full h-8 bg-gradient-to-r from-amber-100 to-amber-200 rounded-lg opacity-30 -z-10"></div>
               </div>
               <p className="text-gray-700 leading-relaxed">
                 We provide job placement support in major metropolitan cities, including opportunities in government hospitals and the private sector, through our own company network.

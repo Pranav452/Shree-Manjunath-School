@@ -25,7 +25,10 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
+        {/* forcedTheme="light": the site has no dark-mode toggle anywhere in the UI,
+            so enableSystem was silently switching visitors with a dark OS/browser
+            preference into the dark palette (black background, white text). */}
+        <ThemeProvider attribute="class" defaultTheme="light" forcedTheme="light" disableTransitionOnChange>
           <ScrollContext>
             <div className="flex flex-col min-h-screen">
               <Header />

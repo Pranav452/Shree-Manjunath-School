@@ -1,10 +1,25 @@
 import { NextRequest, NextResponse } from 'next/server'
 import nodemailer from 'nodemailer'
+import { getSql } from '@/lib/db'
+import { ADMIN_RECIPIENTS } from '@/lib/mail'
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json()
     const { name, email, phone, subject, message } = body
+
+    // Persist the submission first. If the database is unavailable we still
+    // want the email to go out, so this failure doesn't abort the request —
+    // it's only logged.
+    try {
+      const sql = getSql()
+      await sql`
+        INSERT INTO contact_submissions (name, email, phone, subject, message)
+        VALUES (${name}, ${email}, ${phone}, ${subject}, ${message})
+      `
+    } catch (dbError) {
+      console.error('Contact form: failed to store submission in database:', dbError)
+    }
 
     // Create transporter using Gmail SMTP
     const transporter = nodemailer.createTransport({
@@ -18,7 +33,7 @@ export async function POST(request: NextRequest) {
     // Email content
     const mailOptions = {
       from: process.env.GMAIL_USER || 'pranavnairop090@gmail.com',
-      to: 'pranavnairop090@gmail.com',
+      to: ADMIN_RECIPIENTS,
       subject: `Nursing School Contact Form: ${subject}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">

@@ -16,7 +16,10 @@ export default function Hero() {
             backgroundPosition: "center",
           }}
         >
-          <div className="absolute inset-0 bg-black/40"></div>
+          {/* Scrim: a flat 40% wash left the copy at ~2:1 over the bright
+              window in the photo. A left-weighted gradient keeps the text
+              column dark (white on it >= 7:1) without dimming the image. */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/30"></div>
         </div>
       </div>
       <div className="container relative z-10">
