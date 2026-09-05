@@ -90,9 +90,7 @@ export default function FeesPage() {
           <div>
             <p className="font-semibold mb-2">Important Notes:</p>
             <ul className="list-disc pl-5 space-y-1 text-muted-foreground">
-              <li>Hostel fees are optional and charged separately.</li>
-              <li>Fees are non-refundable except as per institute / state norms.</li>
-              <li>Scholarship-eligible students may pay reduced or nil fees.</li>
+              <li>Hostel and mess are completely free for economically weaker students, regardless of caste.</li>
             </ul>
           </div>
         </div>
