@@ -1,6 +1,7 @@
 import { Metadata } from "next"
 import Link from "next/link"
 import { AdmissionForm } from "@/components/ui/AdmissionForm"
+import AdmissionNotification from "@/components/sections/admission-notification"
 
 export const metadata: Metadata = {
   title: "Admissions 2026–27 | Shri Manjunath School of Nursing, Vaduj",
@@ -31,6 +32,8 @@ export default function AdmissionsPage() {
           </a>
         </div>
       </section>
+
+      <AdmissionNotification />
 
       {/* Registration */}
       <section id="register" className="container mx-auto px-6 py-16">
