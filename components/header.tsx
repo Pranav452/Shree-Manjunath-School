@@ -13,6 +13,7 @@ const navLinks = [
   { name: "Programs", href: "/programs" },
   { name: "Admissions", href: "/admissions" },
   { name: "Fees", href: "/fees" },
+  { name: "Merit Lists", href: "/merit-list" },
   { name: "Board Members", href: "/faculty" },
   { name: "Contact", href: "/contact" },
 ]
